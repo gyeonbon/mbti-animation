@@ -1,0 +1,4 @@
+// Node.js 표준 모듈만 사용한 로컬 정적 파일 서버입니다.
+const http=require("node:http"),fs=require("node:fs"),path=require("node:path");
+const base=__dirname,port=8080,mime={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".png":"image/png",".md":"text/plain; charset=utf-8"};
+http.createServer((req,res)=>{try{const u=new URL(req.url,"http://127.0.0.1");const file=path.resolve(base,"."+decodeURIComponent(u.pathname==="/"?"/index.html":u.pathname));if(!file.startsWith(base+path.sep)){res.writeHead(403);return res.end();}const data=fs.readFileSync(file);res.writeHead(200,{"content-type":mime[path.extname(file)]||"application/octet-stream"});res.end(data);}catch{res.writeHead(404);res.end("Not found");}}).listen(port,"127.0.0.1",()=>console.log("http://127.0.0.1:"+port));
