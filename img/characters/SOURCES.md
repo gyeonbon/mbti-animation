@@ -21,5 +21,5 @@
 | ENTJ.png | 나미리 선생님 | https://www.shinchan-app.jp/images/about/img_character12.png |
 | ISFP.png | 차은주 선생님 | https://www.shinchan-app.jp/images/about/img_character13.png |
 | ENFP.png | 수지 | https://www.shinchan-app.jp/images/about/img_character14.png |
-| ISTP.png | 흑기(쿠로이소) | https://www.shinchan-app.jp/images/about/img_character15.png |
+| ISTP.png | 흑곰 | https://www.shinchan-app.jp/images/about/img_character15.png |
 | INFJ.png | 이슬이 누나 | https://www.shinchan-app.jp/images/about/img_character16.png |
